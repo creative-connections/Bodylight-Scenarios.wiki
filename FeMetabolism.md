@@ -1,3 +1,3 @@
 # Metabolismus železa
 
-Tato kapitola představí fyziologii pulsujícího kardiovaskulárního systému a patofyziologii některých vybraných stavů.
+Tato kapitola představí fyziologii metabolismu železa v těle a patofyziologii některých vybraných stavů.
