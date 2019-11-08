@@ -2,11 +2,16 @@
 
 Tato wiki funguje jako repozitář kapitol a scénářů virtuálního pacienta. 
 
+Pro editaci existující kapitoly:
+  * vyberte v pravém seznamu kapitolu (např. GasExchange.cs)
+  * stiskněte tlačítko `Edit`
+  * editujte
+  * po dokončení stiskněte tlačítko `Save Page`
+
 Pro vytvoření nové kapitoly:
   * editujte [Home.cs](Home.cs) (pro české) nebo [Home.en](Home.en) (pro anglické).
-  * do existujícího seznamu přidejte odkaz na novou, ještě neexistující kapitolu
+  * do existujícího seznamu přidejte odkaz na novou, ještě neexistující kapitolu ve formě `[nazev kapitoly](nazev_souboru.cs)` např. `[Výměna plynů](GasExchange.cs)`. 
+  * Příponu `.cs` používejte pro české texty. Příponu `en` pro anglické texty
   * tlačítkem `Save` uložte
   * klepnutím na odkaz nové kapitoly se otevře editační okno, editujte v syntaxy "Markdown" nebo "Creole wiki"
 
-Pro editaci existující kapitoly:
-  * vyberte v pravém seznamu
