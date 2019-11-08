@@ -2,13 +2,13 @@
 
 Následující výukové texty a aplikace
 
-[Přenos krevních plynů](GasExchange)
+[Přenos krevních plynů](GasExchange.cs)
 
-[Hemodynamika kardiovaskulárního systému](Hemodynamics)
+[Hemodynamika kardiovaskulárního systému](Hemodynamics.cs)
 
-[Metabolismus železa](FeMetabolism)
+[Metabolismus železa](FeMetabolism.cs)
 
-[Funkce ledvin](KidneyFunction)
+[Funkce ledvin](KidneyFunction.cs)
 
 
 
