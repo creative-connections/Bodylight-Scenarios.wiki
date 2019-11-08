@@ -4,6 +4,6 @@ Tato kapitola je úvodem ke studiu fyziologie a patofyziologie přenosu krevníc
 
 ![o2co2](images/o2co2.PNG)
 
-[Disociační křivka kyslíku](disiciacni_krivka_kysliku)
+[Disociační křivka kyslíku](disociacni_krivka_kysliku)
 
 Autoři: Tomáš Kulhánek, Jiří Kofránek
