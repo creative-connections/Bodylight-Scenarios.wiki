@@ -1,4 +1,4 @@
-# Bodylight-Editor a repozitář kapitol a scénářů
+# Bodylight-Editor, repozitář kapitol a scénářů
 
 Tato wiki funguje jako repozitář kapitol a scénářů virtuálního pacienta a využívá github wiki jako webový editor. 
 
