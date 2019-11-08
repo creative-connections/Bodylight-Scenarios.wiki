@@ -15,3 +15,6 @@ Pro vytvoření nové kapitoly:
   * tlačítkem `Save` uložte
   * klepnutím na odkaz nové kapitoly se otevře editační okno, editujte v syntaxy "Markdown". Další formy syntaxe budou zvažovány (Creole wiki, ...)
 
+Aplikace Bodylight scenarios bere obsah stránek (Home.cs) a (Home.en) podle nastaveného jazyka a renderuje ho přímo do textového okna 
+https://bodylight.physiome.cz/Bodylight-Scenarios/#/scenarios 
+
