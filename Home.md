@@ -1,6 +1,6 @@
-# Repozitář scénářů
+# Bodylight-Editor a repozitář kapitol a scénářů
 
-Tato wiki funguje jako repozitář kapitol a scénářů virtuálního pacienta. 
+Tato wiki funguje jako repozitář kapitol a scénářů virtuálního pacienta a využívá github wiki jako webový editor. 
 
 Pro editaci existující kapitoly:
   * vyberte v pravém seznamu kapitolu (např. GasExchange.cs)
