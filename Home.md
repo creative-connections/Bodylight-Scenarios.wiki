@@ -13,5 +13,5 @@ Pro vytvoření nové kapitoly:
   * do existujícího seznamu přidejte odkaz na novou, ještě neexistující kapitolu ve formě `[nazev kapitoly](nazev_souboru.cs)` např. `[Výměna plynů](GasExchange.cs)`. 
   * Příponu `.cs` používejte pro české texty. Příponu `en` pro anglické texty
   * tlačítkem `Save` uložte
-  * klepnutím na odkaz nové kapitoly se otevře editační okno, editujte v syntaxy "Markdown" nebo "Creole wiki"
+  * klepnutím na odkaz nové kapitoly se otevře editační okno, editujte v syntaxy "Markdown". Další formy syntaxe budou zvažovány (Creole wiki, ...)
 
