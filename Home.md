@@ -1,4 +1,8 @@
-# Bodylight-Editor, repozitář kapitol a scénářů
+# WIKI scénářů, repozitář kapitol a scénářů
+
+**POZOR - toto je prototyp.** pro porovnání mezi GITHUB WIKI repozitářem a GITHUB repozitářem.
+  * GITHUB WIKI - nadstavba nad existujícím repozitářem, dobré pro dokumentaci, přímo edituje WIKI (možno zvolit formát, Markdown, Creole wiki, MediaWiki, ...), renderování možno přímo v externí aplikaci viz https://bodylight.physiome.cz/Bodylight-Scenarios/#/scenarios 
+  * GITHUB - zdrojové kódy, možno editovat Markdown, více svobody a zodpovědnosti, renderování v externí aplikaci může být omezeno politikou CORS (není otestováno)
 
 Tato wiki funguje jako repozitář kapitol a scénářů virtuálního pacienta a využívá github wiki jako webový editor. 
 
